@@ -100,7 +100,7 @@ erDiagram
         json config_data "見た目の設定値 (JSON形式)"
         string image_url "R2ストレージの画像URL"
         int created_at "作成日時 (Unixタイムスタンプ)"
-        int views_count "閲覧数 (オプション)"
+        int likes_count "いいね数"
     }
 
     %% ストレージとの関係性（概念的な紐付け）
